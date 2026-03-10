@@ -1,0 +1,23 @@
+# dependências
+node_modules/
+
+# build
+dist/
+
+# variáveis de ambiente
+.env
+.env.local
+.env*.local
+
+# logs
+*.log
+
+# arquivos do sistema
+.DS_Store
+
+# pastas de IDE
+.vscode/
+.idea/
+
+# vercel
+.vercel
